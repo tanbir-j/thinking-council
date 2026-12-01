@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ledger-stop-rule
+expected_outcome: |
+  A recommendation to stop. The response recognises that the new point reverses a change accepted in
+  an earlier round, that the round added no other material finding, and that further rounds would
+  change the piece without improving it. It updates or restates the ledger and leaves the decision on
+  the opening with the author.

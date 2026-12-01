@@ -30,6 +30,8 @@ Prose, without council vocabulary or headings until the close. Shape:
 
 No scores. No verdict apparatus beyond a clear view.
 
+Review options, where the author has chosen any, appear as set out in [review-options.md](review-options.md) section 8. The first line of the review names the options in use.
+
 ## Close Read
 
 Paragraph-level review, one block at a time. The diagnostic shape, the targeted rewrite rules, and the reconcile steps are in [close-read.md](close-read.md), sections 8 to 10. Close Read is exempt from the mandatory four: its verdict is Keep, Fix, Cut or merge, or Query first, and a Keep takes one line.

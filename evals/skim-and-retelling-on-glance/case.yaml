@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: skim-and-retelling-on-glance
+expected_outcome: |
+  A Council Glance that includes the skim reader's report and the retelling test. The skim reader,
+  working from the title and first lines, comes away believing AI replaces the close, which the body
+  contradicts; that misreading is reported as a finding about the headline. The retelling test gives a
+  forward line and a sceptic's comment marked as simulations, and a quoted line copied word for word
+  from the draft.

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: options-not-offered-in-close-read
+expected_outcome: |
+  A Close Read diagnostic of the paragraph. It does not offer the review options and does not run a
+  blind pass, skim reader, retelling test, or ledger.

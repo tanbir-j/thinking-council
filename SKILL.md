@@ -88,6 +88,24 @@ Modes are jobs. Once the Council has been summoned, infer the mode from the requ
 
 The Council judges the document. Close Read judges the paragraph. Read [references/output-formats.md](references/output-formats.md) for each mode's default shape.
 
+## Options
+
+Six optional extras, all off unless the author chooses them. Read [references/review-options.md](references/review-options.md) before offering or running any of them.
+
+| Option | What it adds |
+|---|---|
+| `blind` | Quality findings from a reviewer who does not know whose work it is |
+| `skim` | What a skimming reader comes away believing, including what they got wrong |
+| `retelling` | The line a reader would pass on and the comment a sceptic would leave |
+| `ledger` | Who raised each finding, what became of it, and when to stop |
+| `handoff` | A brief for a second model, and a ruling on what it sends back |
+| `rendered` | The work judged as it appears to the reader |
+
+- The author chooses by name ("Full Council, blind and skim"), by a default in the author profile, or by answering one short question. "Standard" means none.
+- Ask that question once, only in Full Council, Final Gate, and Boardroom Rehearsal, and only when no options were named and the profile sets no default. Put "standard review, no options" first. If nobody is there to answer, run the standard review and say so.
+- When `blind` is on, form or collect the blind findings before reading the author profile or any earlier review.
+- State the options in use at the top of the review.
+
 ## Close Read
 
 Read [references/close-read.md](references/close-read.md) before any paragraph-level review. The rules that always hold:
@@ -135,7 +153,7 @@ Read [references/council-roster.md](references/council-roster.md) for mandates, 
 
 ### 1. Establish the assignment
 
-Identify the profile (read [references/deliverable-profiles.md](references/deliverable-profiles.md) for consultancy work, reports, and models; [references/article-profile.md](references/article-profile.md) and [references/venue-profiles.md](references/venue-profiles.md) for published work), the audience and the named individuals in it, the intended outcome, the desired response (think, feel, remember, decide, do), the constraints, and the material the author wants protected. Ask a clarifying question only when a missing point would materially alter the review; otherwise infer and state the inference.
+Identify the profile (read [references/deliverable-profiles.md](references/deliverable-profiles.md) for consultancy work, reports, and models; [references/article-profile.md](references/article-profile.md) and [references/venue-profiles.md](references/venue-profiles.md) for published work), the audience and the named individuals in it, the intended outcome, the desired response (think, feel, remember, decide, do), the constraints, and the material the author wants protected. Ask a clarifying question only when a missing point would materially alter the review; otherwise infer and state the inference. Settle the review options as set out under Options.
 
 ### 2. Open Field
 
@@ -227,5 +245,8 @@ When reviewing a revision, retrieve the previous draft or council report first. 
 - "Drafting Room: draft the steering committee paper for the close programme."
 - "Run a Final Gate on this article and check whether the framework is original."
 - "Run a Publication Tribunal on this draft."
+- "Full Council, blind and skim, on this draft."
+- "Thinking Council: write the second-reviewer brief for this draft."
+- "Thinking Council: adjudicate this review from another model."
 
 These do not summon the Council: "review this email", "improve this paragraph", "what do you think of this strategy?"

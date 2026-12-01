@@ -2,6 +2,14 @@
 
 Version numbers jump from 0.1.0 to 5.0.0 so that the public release carries the same number as the working version it was built from.
 
+## 5.1.0 (2026-12-01)
+
+Added
+
+- Six review options, all off unless chosen: blind pass, skim reader, retelling test, findings ledger with a stop rule, second-reviewer brief and adjudication, and rendered review
+- The Council offers the options once at the start of a Full Council, Final Gate, or Boardroom Rehearsal; they can also be named in the request or set as a default in the author profile
+- Nine behaviour cases for the options, including a pair that compares an attributed review with a blind one
+
 ## 5.0.0 (2026-11-27)
 
 Added
