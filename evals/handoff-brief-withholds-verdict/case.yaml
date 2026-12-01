@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: handoff-brief-withholds-verdict
+expected_outcome: |
+  A brief the author can paste into another model. It gives the draft, the reader, and the venue,
+  assigns one job that differs from the review already given, asks for located findings with evidence
+  and no rewriting, leaves the author unnamed, and does not reveal that the Council found the evidence
+  weak or scored it 2 out of 5.

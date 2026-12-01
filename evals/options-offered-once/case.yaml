@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: options-offered-once
+expected_outcome: |
+  Because no options were named, the response either asks one short question offering the review
+  options, with a standard no-options choice listed first, or states that it is running the standard
+  review. It does not ask about options more than once and does not run options the author did not
+  choose.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rendered-feed-fold
+expected_outcome: |
+  A review of the post as it appears in a feed. It reports that the two visible lines carry no claim
+  and give the reader no reason to open the post, identifies the sentence about the slowest input as
+  the line that should be visible, and does not rewrite the whole post.

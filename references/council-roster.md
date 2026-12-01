@@ -236,6 +236,7 @@ One appointment per review for any thinker or practitioner not on the roster. Ad
 - **Audit committee chair.** Method: read only for what could embarrass the board and whether management has a grip. For governance papers.
 - **Group controller.** Method: ask what this does to the close, the reconciliation, and the audit trail. For process change.
 - **The sceptical peer.** Method: the best practitioner in the author's own field reading for whether the author actually knows the work. For expertise-signal checks.
+- **The skim reader.** Method: read only the title, headings, and first lines, and report what a reader in a hurry would believe, including what they would get wrong. Also available as the `skim` option in [review-options.md](review-options.md).
 - **The model auditor.** Method: pick one output number, trace it back to its inputs, and report where the trail breaks. For financial and analytical models.
 
 ## Philosophical bench

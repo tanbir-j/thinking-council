@@ -29,6 +29,23 @@ The Council runs on demand. It starts when you name it or ask for one of its mod
 
 In products that read `agents/openai.yaml`, automatic triggering can be switched off altogether by adding `policy.allow_implicit_invocation: false`. The skill then has to be selected explicitly each time, so the setting is left off here.
 
+## Options
+
+Six optional extras make a review more independent, closer to how the reader meets the work, and easier to manage across rounds and reviewers. All are off unless you choose them.
+
+| Option | What it adds |
+|---|---|
+| `blind` | Quality findings from a reviewer who does not know whose work it is |
+| `skim` | What a skimming reader comes away believing, including what they got wrong |
+| `retelling` | The line a reader would pass on and the comment a sceptic would leave |
+| `ledger` | Who raised each finding, what became of it, and when to stop |
+| `handoff` | A brief for a second model, and a ruling on what it sends back |
+| `rendered` | The work judged as it appears to the reader |
+
+Choose by name ("Full Council, blind and skim"), set a default in your author profile, or answer the one question the Council asks at the start of a Full Council, Final Gate, or Boardroom Rehearsal. "Standard" means none.
+
+The blind pass and the skim reader run as separate reviewers where the platform allows it. Elsewhere they are approximated, and the review says so.
+
 ## Close Read
 
 Close Read rests on one finding: the largest gains in clarity come from fixing the thought before polishing the sentence. For each block it asks what job the block has, what it claims, why the claim holds, what follows, how a reader would check it, and which ideas it has merged. Voice comes last.
@@ -50,6 +67,7 @@ Close Read is an editorial method. It makes no claim about who or what wrote a t
 SKILL.md                     router: modes, chambers, workflow
 references/
 ├── close-read.md            paragraph-level review
+├── review-options.md        blind pass, skim reader, retelling, ledger, second reviewer, rendered
 ├── council-roster.md        seats, methods, guards
 ├── thinking-modes.md        compression, expansion, reflection, execution
 ├── article-profile.md       published work: gates, scorecard, verdicts
@@ -105,7 +123,9 @@ Review externally sourced skills before installing them.
 
 ## Tests
 
-Each folder under `evals/` holds a prompt, a description of a good result, and a set of single-statement graders. Every passage in them is invented. They test behaviour: diagnosing without rewriting, leaving a strong paragraph alone, protecting quotations and figures, catching lost material, refusing to invent facts, and staying out of an unrelated task.
+Each folder under `evals/` holds a prompt, a description of a good result, and a set of single-statement graders. Every passage in them is invented. They test behaviour: diagnosing without rewriting, leaving a strong paragraph alone, protecting quotations and figures, catching lost material, refusing to invent facts, staying out of an unrelated task, and running the options as described.
+
+Two cases form a pair: the same draft is reviewed once with the author praising it and once through the blind pass. Comparing the two shows whether hiding the author changes what the review finds.
 
 `evals/trigger-eval.json` lists prompts that should and should not summon the Council. A skill that works well and turns up uninvited is still defective.
 

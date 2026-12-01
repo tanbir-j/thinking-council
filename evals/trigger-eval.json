@@ -70,5 +70,17 @@
   {
     "query": "my local council has written to me about a planning application next door, can you help me think through a response",
     "should_trigger": false
+  },
+  {
+    "query": "Full Council, blind and skim, on the attached draft. It's the forecasting piece for the trade press, about 1,100 words.",
+    "should_trigger": true
+  },
+  {
+    "query": "Thinking Council: adjudicate this review I got back from another model, don't re-review the article",
+    "should_trigger": true
+  },
+  {
+    "query": "can you do a blind taste-test style comparison of these two taglines and tell me which reads better",
+    "should_trigger": false
   }
 ]

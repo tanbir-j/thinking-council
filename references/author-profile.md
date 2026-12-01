@@ -45,6 +45,7 @@ Where the author wants the council to push hardest. Name the audience and the ga
 - Final prose: [which venues the author writes word for word themselves, and which may be drafted in full.]
 - AI-detection gate: [which venues scan submissions, if any.]
 - Protected material: [frameworks, terms, or phrases that must survive every edit.]
+- Review options: [which of blind, skim, retelling, ledger, handoff, and rendered to run by default, if any, and whether to ask each time.]
 
 ## Recurring themes
 
