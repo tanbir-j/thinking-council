@@ -5,7 +5,7 @@ Thinking Council is an adaptive skill for reviewing, challenging, and helping to
 Three chambers do the judging:
 
 - **The Harness Team**, a five-part business-thinking chain covering strategic context, evidence, persuasion, people and practical delivery. It runs on every review.
-- **A practitioner bench**, summoned when the work needs it: a strategy partner, an audit partner, a private equity operating partner, or the executive who will read the work.
+- **A practitioner bench**, summoned when the work needs it: a strategy partner, an audit partner, a private equity operating partner, a CIO, an enterprise architect, a transformation director, or the executive who will read the work.
 - **The Council of Philosophers**, a selectively appointed bench used to compress, expand, reflect on or strengthen execution of the argument.
 
 ## Operating modes
@@ -100,7 +100,7 @@ Standard library only. Add `--json` for the full report. The script flags candid
 
 This is a public preview shared for evaluation and feedback.
 
-The article workflow has had the most use. Close Read, the consultancy profiles, and the model profile are newer and have had less.
+The article workflow has had the most use. Close Read, the consultancy profiles, and the model profile are newer and have had less. The CIO, enterprise architect, and transformation director seats arrived in 5.2.0 and have had the least.
 
 ## Installation
 
@@ -117,6 +117,7 @@ Review externally sourced skills before installing them.
 - Close Read: this paragraph is from the section on controls and the reader is a group CFO.
 - Close Read, reconcile: here is my rewrite of that paragraph and the original.
 - Thinking Council, Single counsel: review this proposal as a strategy partner.
+- Thinking Council, Single counsel: review this ERP roadmap as a transformation director.
 - Run a Boardroom Rehearsal on this board paper with the CFO as the reader.
 - Run a Final Gate and assess whether this qualifies as thought leadership.
 - Thinking Council: tell me what must change before this article is worth putting my name on.
@@ -126,6 +127,8 @@ Review externally sourced skills before installing them.
 Each folder under `evals/` holds a prompt, a description of a good result, and a set of single-statement graders. Every passage in them is invented. They test behaviour: diagnosing without rewriting, leaving a strong paragraph alone, protecting quotations and figures, catching lost material, refusing to invent facts, staying out of an unrelated task, and running the options as described.
 
 Two cases form a pair: the same draft is reviewed once with the author praising it and once through the blind pass. Comparing the two shows whether hiding the author changes what the review finds.
+
+Three cases cover the technology and delivery seats: a speed-versus-coherence disagreement reported as a decision, those seats staying out of an article, and a seat explaining its findings where the author has named the field as a development area.
 
 `evals/trigger-eval.json` lists prompts that should and should not summon the Council. A skill that works well and turns up uninvited is still defective.
 

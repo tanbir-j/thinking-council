@@ -99,6 +99,7 @@ For talking points, meeting prep, or interview preparation, add:
 - Leading with the target operating model diagram; the executive wants the problem first.
 - Leading with technology; the executive has been sold technology before.
 - Treating the CFO as the only audience when the CEO, chair, or owner is the real decision-maker.
+- Recommending technology or a programme without the read of the people who must run it and land it; the CIO and the programme owner can stop what the CFO has agreed.
 - Presenting the diagnostic without the first step, or the roadmap without the diagnostic.
 - Underestimating the political cost of the finding to the person who commissioned it.
 - Writing for the finance team when the reader is the board.

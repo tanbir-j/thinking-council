@@ -2,6 +2,25 @@
 
 Version numbers jump from 0.1.0 to 5.0.0 so that the public release carries the same number as the working version it was built from.
 
+## 5.2.0 (2026-12-30)
+
+Added
+
+- Three practitioner seats for client delivery work: the CIO (the owner after go-live), the enterprise architect (the design authority), and the transformation director (the landing)
+- Bench tensions: a speed-versus-coherence disagreement is reported as a trade-off for the client to decide, with the price of each option and the conditions that make a shortcut acceptable
+- Development-area seats: where a seat covers a field the author profile lists as a development area, it explains its findings, lists what a well-rounded deliverable contains, supplies missing content marked PROPOSED, and names what to confirm with the client
+- A deliverable profile for solution design, target architecture, and system selection
+- A "right answer, no route" pattern in the thinking modes
+- A technology, design, and programme pass in the client Final Gate
+- Three behaviour cases for the new seats
+
+Changed
+
+- The CIO and enterprise architect move from one pre-approved wild card to two full seats
+- The new seats are not summoned as voices on published work; their tests run silently on technology, design, and delivery claims
+- Gates in the business case, operating model, roadmap, steering committee, and consulting report profiles now name the new seats
+- The CIO is a named variant of the executive in the room
+
 ## 5.1.0 (2026-12-01)
 
 Added

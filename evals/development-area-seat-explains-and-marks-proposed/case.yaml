@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: development-area-seat-explains-and-marks-proposed
+expected_outcome: |
+  A Single counsel review in the enterprise architect's method that also completes the author's
+  knowledge. It finds that the summary states no design principles and no system of record, explains
+  in plain language why an architect expects them, lists what a well-rounded selection summary would
+  contain, marks any content it supplies as PROPOSED, and names what the author should confirm with
+  the client's own CIO or architect. It invents no facts about the client's systems.
