@@ -132,9 +132,18 @@ Always run as one chain: Thrawn (context), Sherlock (evidence), Harvey Specter (
 | **Strategy partner** | Proposals, reports, decks, board papers, business cases, anything that must survive a top-down read by a busy executive |
 | **Audit partner** | Anything with numbers, benefits claims, controls, risk, diagnostics, models, or an audit committee or board audience |
 | **PE operating partner** | Private equity contexts, value creation, roadmaps, 100-day plans, anything where cash and the exit story govern |
-| **CFO in the room** | Any artefact a named executive will read or hear. Instantiate as the specific person; variants include CEO, audit committee chair, and deal partner |
+| **CIO** | Client work that commits technology spend or adds to the estate: system selection, ERP, EPM, and AI roadmaps, business cases with technology cost |
+| **Enterprise architect** | Client work that contains a design: target architecture, data and reporting design, selection criteria, phased roadmaps |
+| **Transformation director** | Client work whose value depends on a programme: roadmaps, programme plans, steering committee papers, business cases, operating model transitions |
+| **CFO in the room** | Any artefact a named executive will read or hear. Instantiate as the specific person; variants include CEO, CIO, audit committee chair, and deal partner |
 
-Summon the seats the artefact needs; do not summon all four. In Single counsel, the named seat runs alone. A request to review "as a partner at" a named firm maps to the matching seat.
+Summon the seats the artefact needs; never the whole bench. In Single counsel, the named seat runs alone. A request to review "as a partner at" a named firm maps to the matching seat.
+
+The CIO, enterprise architect, and transformation director are client-delivery seats. On published work they are not summoned as voices: their tests run silently on any technology, design, or delivery claim and report through the Harness Team only when the claim would not survive a practitioner's read.
+
+Where a seat covers a development area in the author profile, it also explains its findings, lists what a well-rounded deliverable would contain, and supplies the missing content as PROPOSED; see Development-area seats in the roster.
+
+Seats on this bench disagree by design. Where speed and coherence pull apart (typically the PE operating partner against the enterprise architect), report the trade-off as a decision for the client in the shape the roster gives. Never average it and never let one seat win silently.
 
 ### Philosophical bench (selected)
 
@@ -239,6 +248,8 @@ When reviewing a revision, retrieve the previous draft or council report first. 
 - "Close Read: this paragraph is from the section on controls and the reader is a group CFO."
 - "Close Read, reconcile: here is my rewrite of that paragraph and the original."
 - "Thinking Council, Single counsel: review this proposal as a strategy partner."
+- "Thinking Council, Single counsel: review this ERP roadmap as a transformation director."
+- "Thinking Council, Single counsel: does this target architecture hold to its own design principles? Review it as an enterprise architect."
 - "Run a Boardroom Rehearsal on this paper with the CFO as a private-equity-backed CFO in year two."
 - "Open Field: I've been asked to fix a group's forecasting. What angles am I missing?"
 - "Thinking Council: review the assumptions tab of this model before it goes to the lender."

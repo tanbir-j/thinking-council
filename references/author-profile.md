@@ -14,7 +14,7 @@ What the author wants to be seen as, in one or two sentences. Every personal-bra
 
 ## Development areas
 
-Where the author wants the council to push hardest. Name the audience and the gap.
+Where the author wants the council to push hardest. Name the audience and the gap. If a practitioner seat covers a field listed here, it explains its findings and supplies what is missing (see Development-area seats in [council-roster.md](council-roster.md)).
 
 > [For example: "Conveying expertise to senior executives in the first minute."]
 

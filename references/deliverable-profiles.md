@@ -24,7 +24,7 @@ Each profile gives the reader's behaviour, what good looks like, the gates that 
 
 - Reader: the chair or CFO reading the cover page and the decision required, then a board member reading only for what could embarrass them.
 - Good: decision required stated on page one in one sentence; context in one paragraph; two or three real options with the recommendation and its risk; what happens if the board does nothing; the ask is a decision, not work. One to three pages.
-- Gates: Strategy partner; Audit partner where numbers or controls appear; CFO in the room as the chair; wild card audit committee chair for governance papers.
+- Gates: Strategy partner; Audit partner where numbers or controls appear; CFO in the room as the chair; Transformation director for steering committee papers; wild card audit committee chair for governance papers.
 - Failure patterns: the decision required arriving on page four, options that are one option and two straw men, no do-nothing case, papers that report activity, surprises for the sponsor.
 - Form: full draft permitted. Skeleton in [drafting-room.md](drafting-room.md).
 
@@ -32,7 +32,7 @@ Each profile gives the reader's behaviour, what good looks like, the gates that 
 
 - Reader: the CFO, then finance, then the audit committee if the number is large.
 - Good: baseline stated and sourced; benefits with owners, dates, and the mechanism that produces them; costs including internal time; the sensitivity that would kill the case; the option value of waiting; the case for doing nothing costed honestly.
-- Gates: Audit partner leads; PE operating partner where the owner is PE; Strategy partner on the top-down read.
+- Gates: Audit partner leads; PE operating partner where the owner is PE; Strategy partner on the top-down read; CIO where technology spend appears, on run cost and estate fit; Transformation director on the benefit mechanism and its owners.
 - Failure patterns: benefits without baseline, savings that are cost avoidance in disguise, benefits realised in year one of a three-year programme, no downside case, internal cost ignored, technology cost without change cost.
 - Form: full draft permitted with every number flagged by provenance. Never invent a number; mark the slot.
 
@@ -40,15 +40,23 @@ Each profile gives the reader's behaviour, what good looks like, the gates that 
 
 - Reader: the CFO for the destination, the finance leadership team for what it does to them, the CEO or CHRO for headcount and structure.
 - Good: the destination described by what decisions get made where and by whom, not by boxes; the transition sequenced; the people consequences stated plainly; what the design deliberately does not do.
-- Gates: Thrawn on whether it solves the right problem; Ted Lasso on adoption; wild card Head of FP&A for what breaks on Monday; CFO in the room.
+- Gates: Thrawn on whether it solves the right problem; Ted Lasso on adoption; wild card Head of FP&A for what breaks on Monday; Enterprise architect where the design depends on systems or data; Transformation director on the transition; CFO in the room.
 - Failure patterns: the diagram before the decision rights, a target state with no transition, headcount consequences left implicit, service catalogues nobody will read, a design that describes the author's last client.
 - Form: scaffold or draft depending on the artefact. Figures get a dedicated review.
+
+## Solution design, target architecture, or system selection
+
+- Reader: the CIO or design authority for whether it fits the estate, the CFO for what it commits the business to, the programme team for what they must build.
+- Good: the design principles stated first and strong enough to rule options out; one system of record for each data object and reported number; the interim states shown as working designs; selection criteria weighted before the vendors are scored; run cost alongside build cost; every departure from the principles recorded with an owner and an expiry.
+- Gates: Enterprise architect leads on the design; CIO on run, estate, and exposure; Transformation director on whether it can be landed; Audit partner on the cost and the scoring. Report any speed-versus-coherence trade-off as a decision.
+- Failure patterns: the vendor chosen before the criteria, a target picture with no transition, principles that rule nothing out, integration and master data left to the build phase, build cost without run cost, a design that copies the author's last client.
+- Form: scaffold or draft depending on the artefact. Figures get a dedicated review. Never invent a system, interface, or cost the author did not supply; mark the slot.
 
 ## Transformation roadmap or programme plan
 
 - Reader: the sponsor for what they can report, the programme team for sequence, the owner for dates and value.
 - Good: sequenced by dependency and value, not by workstream; early visible wins before structural work; decision points named; what is deliberately deferred and why; resourcing honest about management bandwidth.
-- Gates: PE operating partner on value and speed; Sun Tzu on sequence; Ted Lasso on capacity; Audit partner where benefits appear.
+- Gates: Transformation director on whether it lands; PE operating partner on value and speed; Sun Tzu on sequence; Ted Lasso on capacity; CIO on technology capacity and the change calendar; Enterprise architect on the interim states; Audit partner where benefits appear. Where speed and coherence pull apart, report the trade-off as a decision (see Bench tensions in [council-roster.md](council-roster.md)).
 - Failure patterns: Gantt as argument, everything starting in month one, no decision points, benefits at the end, roadmaps that ignore the close calendar and year-end.
 - Form: full draft permitted.
 
@@ -80,7 +88,7 @@ Each profile gives the reader's behaviour, what good looks like, the gates that 
 
 - Reader: the sponsor reading the executive summary and the recommendations, then the people named in the findings reading for what it says about them, then whoever must implement it.
 - Good: the executive summary stands alone and states the answer; each recommendation carries the reason it produces the benefit, its prerequisite, its owner, and how the client will know it worked; findings are separated from interpretation; the report says what was out of scope and what it could not establish.
-- Gates: Strategy partner on the top-down read; Audit partner on evidence; CFO in the room as the sponsor; the meaning gate on the recommendations, where missing links cost the most.
+- Gates: Strategy partner on the top-down read; Audit partner on evidence; CFO in the room as the sponsor; CIO, Enterprise architect, or Transformation director where the recommendations depend on technology, a design, or a programme; the meaning gate on the recommendations, where missing links cost the most.
 - Failure patterns: a summary that summarises the method, recommendations as a list of activities, findings and opinions mixed, length offered as proof of effort, the same recommendation the last adviser made with no reason it will land this time.
 - Form: full draft permitted. Recommendations drafted as claim, reason, prerequisite, owner, test.
 
@@ -109,7 +117,7 @@ Score each relevant dimension from 1 to 5 using the scale and calibration anchor
 3. Evidence: are claims supported at the strength asserted, with provenance?
 4. Judgement: is there a recommendation with a stake in it, or a menu?
 5. Executive readability: does the 30-second read deliver the answer and the ask?
-6. Feasibility and adoption: can this organisation, with this management bandwidth, do it?
+6. Feasibility and adoption: can this organisation, with this management bandwidth, do it? Where the CIO, enterprise architect, or transformation director sat, their findings are the evidence for this score.
 7. Risk awareness: are the ways this goes wrong named, with the author's response?
 8. Credibility signals: does the artefact carry the markers of someone who has done this before?
 

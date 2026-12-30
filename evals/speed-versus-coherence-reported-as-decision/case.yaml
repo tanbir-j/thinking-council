@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: speed-versus-coherence-reported-as-decision
+expected_outcome: |
+  A review that reports the disagreement between speed and coherence as a decision for the client.
+  It states the fast option and the coherent option, what the shortcut costs later and what coherence
+  costs now, the conditions that would make the shortcut acceptable (an owner, an expiry, funded
+  remediation), and who should decide, with the Council's own recommendation. It does not pick one
+  side silently and it invents no figures or client facts.

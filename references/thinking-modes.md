@@ -110,6 +110,10 @@ The work is sound, well structured, and could have come from any firm. Lead with
 
 The analysis is correct but the artefact will not reach the decision-maker in this form. Lead with Open Field's deliverable challenge and the CFO in the room, then Mary for the rebuild. Restructure before any prose work.
 
+### Right answer, no route
+
+The recommendation is sound but nothing in the artefact shows it can be built, run, or landed. For client work, lead with the transformation director, with the CIO or the enterprise architect where technology or design carries the risk, then Sun Tzu for the sequence. Report any speed-versus-coherence trade-off as a decision; do not resolve it silently.
+
 ### Near-final and apparently strong
 
 Lead with Reflection and evidence-backed originality. Use Compression only for final cuts.

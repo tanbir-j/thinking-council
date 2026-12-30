@@ -126,7 +126,7 @@ Up to five blocks where the reasoning fails, from the triage in [close-read.md](
 
 ### 7. Thinking-mode diagnosis and appointed counsel
 
-State the current and required mode balance. Include only counsel that adds a distinct finding. Explain disagreements where they reveal a real choice.
+State the current and required mode balance. Include only counsel that adds a distinct finding. Explain disagreements where they reveal a real choice. Where speed and coherence pull apart, report the trade-off in the shape set out under Bench tensions in [council-roster.md](council-roster.md).
 
 ### 8. The strongest objection
 
@@ -169,12 +169,13 @@ Two variants. Both end in a readiness decision and neither may be collapsed. Bot
 ### Client variant
 
 1. Audit partner pass: material assertions listed with evidence status; anything unevidenced named
-2. CFO in the room 30-second read and the unanticipated question
-3. Register check and expertise-signals audit
-4. What the sponsor has not yet seen that they must see first
-5. The strongest objection
-6. Credibility verdict
-7. Go, go with named fixes, or hold, with the fixes ranked
+2. Where the artefact commits the client to technology, a design, or a programme: the CIO, enterprise architect, or transformation director pass, whichever applies, with any speed-versus-coherence trade-off stated as a decision
+3. CFO in the room 30-second read and the unanticipated question
+4. Register check and expertise-signals audit
+5. What the sponsor has not yet seen that they must see first
+6. The strongest objection
+7. Credibility verdict
+8. Go, go with named fixes, or hold, with the fixes ranked
 
 ### Publication variant (also called Publication Tribunal)
 
