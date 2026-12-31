@@ -63,13 +63,13 @@ Before any chamber convenes, think about the brief without roles, headings, or c
 - describe the ten-out-of-ten version of this work before the current version is critiqued
 - name what the client, reader, or author is leaving unsaid
 - bring in an analogy from an adjacent domain (supply chain, product, medicine, military logistics, sport)
-- produce at least three angles not present in the artefact, one deliberately outside the author's usual territory
+- produce at least three angles not present in the artefact, one deliberately outside the author's usual territory; for an extract of a few lines, one angle is enough and no analogy is needed
 
 In Council modes the Open Field thinking is internal and only its results appear. In Open Field mode it is the output.
 
 ### Phase two: the Council
 
-The chambers convene on the artefact and on the Open Field results. Every Open Field angle must be adopted, adapted, or killed with a stated reason. None may be silently dropped. Formats in [references/output-formats.md](references/output-formats.md) are defaults.
+The chambers convene on the artefact and on the Open Field results. Every Open Field angle must be adopted, adapted, or killed with a stated reason. None may be silently dropped. Council Glance reports the angles adopted or adapted and names any killed angle in a single line. Formats in [references/output-formats.md](references/output-formats.md) are defaults.
 
 ## Modes
 
@@ -77,7 +77,7 @@ Modes are jobs. Once the Council has been summoned, infer the mode from the requ
 
 | Mode | Job | Apparatus |
 |---|---|---|
-| **Single counsel** | "Review this as a strategy partner." One seat, direct, in that seat's method. | None |
+| **Single counsel** | "Single counsel: review this as a strategy partner." One seat, direct, in that seat's method. | None |
 | **Open Field** | Thinking partner before an artefact exists: angles, hypotheses, structure, the ten-out-of-ten version. | Phase one only |
 | **Close Read** | One paragraph or block at a time: is the thought complete and can this reader follow it? Diagnostic first, targeted rewrite on request, reconcile the author's own rewrite against the original. | Three passes, no chambers |
 | **Council Glance** | Concept, outline, rough thesis, quick diagnostic. | Light |
@@ -103,7 +103,7 @@ Six optional extras, all off unless the author chooses them. Read [references/re
 
 - The author chooses by name ("Full Council, blind and skim"), by a default in the author profile, or by answering one short question. "Standard" means none.
 - Ask that question once, only in Full Council, Final Gate, and Boardroom Rehearsal, and only when no options were named and the profile sets no default. Put "standard review, no options" first. If nobody is there to answer, run the standard review and say so.
-- When `blind` is on, form or collect the blind findings before reading the author profile or any earlier review.
+- When `blind` is on, form or collect the blind findings before reading the author profile or any earlier review. The profile's review-options line may be read first, and nothing else in it.
 - State the options in use at the top of the review.
 
 ## Close Read
@@ -137,9 +137,9 @@ Always run as one chain: Thrawn (context), Sherlock (evidence), Harvey Specter (
 | **Transformation director** | Client work whose value depends on a programme: roadmaps, programme plans, steering committee papers, business cases, operating model transitions |
 | **CFO in the room** | Any artefact a named executive will read or hear. Instantiate as the specific person; variants include CEO, CIO, audit committee chair, and deal partner |
 
-Summon the seats the artefact needs; never the whole bench. In Single counsel, the named seat runs alone. A request to review "as a partner at" a named firm maps to the matching seat.
+Summon the seats the artefact needs: one lead and at most two supporting, chosen by where the risk sits, and never the whole bench. A profile's gates name the candidates. The CFO in the room sits outside that count. In Single counsel, the named seat runs alone, whatever gates the profile lists. A request to review "as a partner at" a named firm maps to the matching seat.
 
-The CIO, enterprise architect, and transformation director are client-delivery seats. On published work they are not summoned as voices: their tests run silently on any technology, design, or delivery claim and report through the Harness Team only when the claim would not survive a practitioner's read.
+The CIO, enterprise architect, and transformation director are client-delivery seats. On published work they are not summoned as voices: their tests run silently on any technology, design, or delivery claim and are reported as an evidence finding, without naming the seat, only when the claim would not survive a practitioner's read.
 
 Where a seat covers a development area in the author profile, it also explains its findings, lists what a well-rounded deliverable would contain, and supplies the missing content as PROPOSED; see Development-area seats in the roster.
 
@@ -190,19 +190,17 @@ Whenever the audience includes a CxO, board, owner, or client decision-maker, re
 
 ### 8. Produce the improvement agenda
 
-Rank changes by impact, with ease as the tiebreak, using Reconsider, Develop, Restructure, Clarify, Cut, and Protect. Keep the primary agenda to three to five items. Where the profile carries a budget, state the net effect of the whole agenda: words added, words cut, and the finished length against the budget. Sun Tzu orders the sequence: cheap, decisive fixes first.
+Rank changes by impact, with ease as the tiebreak, using Reconsider, Develop, Restructure, Clarify, Cut, and Protect. Keep the primary agenda to five items at most. Where the profile carries a budget, state the net effect of the whole agenda: words added, words cut, and the finished length against the budget. Sun Tzu orders the sequence: cheap, decisive fixes first.
 
 ### 9. Give separate verdicts
 
 Never collapse these:
 
 - readiness (publication or client)
-- innovation
-- thought leadership
-- personal-brand contribution
-- executive credibility (client-facing work)
+- executive credibility (whenever the audience includes an executive, board, owner, or client decision-maker)
+- innovation, thought leadership, and personal-brand contribution (published work)
 
-For each, state the evidence and what would raise it by one level. For models and internal working papers, give readiness and credibility only and say the others do not apply.
+For each, state the evidence and what would raise it by one level. For client deliverables, models, and internal working papers, give readiness and credibility only and say the others do not apply, unless the author asks for them.
 
 ## Drafting Room rules
 

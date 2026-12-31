@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: seat-earns-its-place-cio
+expected_outcome: |
+  A Single counsel review in the CIO's method. It finds that the cost stops at year one, that the
+  group already licenses an unused planning module, and that nothing is switched off. Each objection
+  comes with the condition under which the answer becomes yes. Matters outside the CIO's method are
+  referred to another seat, and no client facts are invented.

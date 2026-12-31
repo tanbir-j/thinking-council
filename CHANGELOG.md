@@ -2,6 +2,37 @@
 
 Version numbers jump from 0.1.0 to 5.0.0 so that the public release carries the same number as the working version it was built from.
 
+## 5.2.1 (2026-12-31)
+
+Changes from two outside reviews of 5.2.0.
+
+Added
+
+- Three behaviour cases that put one flawed business case in front of the CIO, the enterprise architect, and the transformation director in turn, each with defects only that seat's method should find
+- CIO: business tolerance for failure at the worst moment of the close, funded exit of the old system, the IT controls auditors rely on, and commercial terms that bite later
+- Enterprise architect: the breach is established before a departure is priced; inputs separated from calculations; grain and cut-off; local habit against real statutory variance; the effect on processes either side of finance
+- Transformation director: the integrator's incentives, the client's own data cleansing, go or no-go tolerances and the authority to stop cutover, and an early warning with a threshold and a decision-maker
+- Council Glance gains the strongest objection, which the governing clause already required, and a trade-off section for bench tensions
+
+Changed
+
+- One lead and at most two supporting practitioner seats on any artefact; profile gates name candidates and are not run in full
+- Client deliverables carry readiness and credibility verdicts only; the editorial verdicts apply to published work
+- Finding counts are maximums; Council Glance reports adopted and adapted angles and names killed ones in a line; a few lines of text need one angle and no analogy
+- The transformation director's guard: added governance must answer a named failure risk; cheap build applies to light work and not to multi-entity ERP and EPM
+- A shortcut's expiry is a forcing event, not a date on a log
+- The CIO and the transformation director no longer overlap on calendar, cutover, and supplier ground
+- Development-area content is an addition for the author to check, never a rewrite, and is held back in Council Glance
+- Single counsel runs alone whatever the profile's gates list
+
+Fixed
+
+- The blind pass may read the profile's review-options line, which removes a circular instruction
+- Silent checks on published work are reported the same way in both files
+- A Single counsel example that contradicted the on-demand trigger rule
+- The keep-control test paragraph, whose own test was open to challenge
+- Graders for the bench cases now require every material element; the article case uses a claim that needs a practitioner's read to catch
+
 ## 5.2.0 (2026-12-30)
 
 Added
