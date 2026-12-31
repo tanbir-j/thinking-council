@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: seat-earns-its-place-transformation-director
+expected_outcome: |
+  A Single counsel review in the transformation director's method. It finds that the benefit has no
+  owner and no mechanism for banking it, that the plan leans on four financial controllers through
+  year-end, and that the programme closes a month after go-live on the integrator's plan with no
+  stabilisation. It names where the programme is most likely to stall. Matters outside the method
+  are referred, and no client facts are invented.

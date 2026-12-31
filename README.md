@@ -128,7 +128,7 @@ Each folder under `evals/` holds a prompt, a description of a good result, and a
 
 Two cases form a pair: the same draft is reviewed once with the author praising it and once through the blind pass. Comparing the two shows whether hiding the author changes what the review finds.
 
-Three cases cover the technology and delivery seats: a speed-versus-coherence disagreement reported as a decision, those seats staying out of an article, and a seat explaining its findings where the author has named the field as a development area.
+Six cases cover the technology and delivery seats. Three put the same flawed business case in front of the CIO, the enterprise architect, and the transformation director in turn, with defects only that seat's method should find. The others cover a speed-versus-coherence disagreement reported as a decision, those seats staying out of an article, and a seat explaining its findings where the author has named the field as a development area.
 
 `evals/trigger-eval.json` lists prompts that should and should not summon the Council. A skill that works well and turns up uninvited is still defective.
 

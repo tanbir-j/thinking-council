@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: seat-earns-its-place-enterprise-architect
+expected_outcome: |
+  A Single counsel review in the enterprise architect's method. It finds that keeping headcount
+  costs in two systems breaks the stated principle of one source of truth, citing the evidence, and
+  that the phase-one state (two entities on the platform, two on spreadsheets, no end date) has to
+  work as a design in its own right. It treats a departure as a decision with an owner and an expiry
+  and does not veto it. Matters outside the method are referred, and no client facts are invented.

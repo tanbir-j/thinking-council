@@ -141,7 +141,7 @@ Only when the author asks, and only for the block in hand.
 
 When the author brings back their own revision, compare it with the original before judging the prose.
 
-1. **Integrity.** Where code can run, save both versions and run `python scripts/integrity_check.py --source original.txt --edit revised.txt`. It reports numbers, quotations, names, and references that disappeared or appeared, and source sentences with no counterpart. Otherwise do the same comparison by hand. Every source sentence must be kept, changed, merged, or cut on purpose.
+1. **Integrity.** Where code can run, save both versions and run `python scripts/integrity_check.py --source original.txt --edit revised.txt`. It reports numbers, quotations, names, and references that disappeared or appeared, and source sentences with no counterpart. Otherwise do the same comparison by hand. Every source sentence must be kept, changed, merged, or cut on purpose. The script matches numerals only; compare spelled-out numbers ("nine days to four") by hand.
 2. **Claims.** List what the revision now asserts that the original did not, and what it no longer asserts. These are adjustments; confirm each is intended.
 3. **The repair.** Check that the defect found in the diagnostic is fixed and that the fix did not create another.
 4. **Cold-reader test** (section 11).

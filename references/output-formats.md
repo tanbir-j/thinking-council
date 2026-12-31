@@ -4,7 +4,7 @@ These are defaults, not mandates. Adapt headings, add sections the material dema
 
 Four elements are mandatory in every review mode and may never be collapsed: the verdict, the findings, the strongest objection, and the next move. Everything else is adaptive.
 
-Open Field results appear in every Council mode as "Angles carried forward": each angle adopted, adapted, or killed with the reason. None may be dropped silently.
+Open Field results appear in every Council mode as "Angles carried forward": each angle adopted, adapted, or killed with the reason. None may be dropped silently. Council Glance reports the angles adopted or adapted and names any killed angle in a single line.
 
 ## Single counsel
 
@@ -12,11 +12,13 @@ One seat, in its own method, with no chamber apparatus. Shape:
 
 1. The seat and its method in one line
 2. The verdict
-3. Findings in that seat's terms (three to five)
+3. Findings in that seat's terms (five at most)
 4. The strongest objection from that seat's perspective
 5. Next move
 
 If the seat's method cannot reach a finding the user needs, say so and name the seat that would.
+
+Where the seat covers a development area in the author profile, add after the findings: what a well-rounded deliverable of this type contains that this one does not, any content supplied as PROPOSED, and what to confirm with the client.
 
 ## Open Field
 
@@ -54,23 +56,31 @@ Identify the strongest idea or asset to protect.
 
 ### Angles carried forward
 
-From Open Field: adopted, adapted, or killed with the reason. One line each.
+From Open Field: the angles adopted or adapted, one line each. Name any killed angle in a single line.
 
 ### Where it falls short
 
-Give three to five findings. For each:
+Give up to five findings. One is enough when one is all there is. For each:
 
 - finding
 - why it matters
 - practical improvement
 
+### Trade-off
+
+Only where seats disagree on speed versus coherence: the trade-off in the shape set out under Bench tensions in [council-roster.md](council-roster.md).
+
 ### Thinking balance
 
-State the next required balance of Compression, Expansion, Reflection, and Execution. Name only the selected philosophers.
+Include only when it changes the next move. State the next required balance of Compression, Expansion, Reflection, and Execution, and name the philosophers or practitioner seats selected.
 
-### Positioning verdicts
+### The strongest objection
 
-Give editorial verdicts for innovation, thought leadership, and personal brand, plus the credibility verdict where the audience includes an executive or client. State what would raise each by one level.
+Mandatory. The single strongest objection an informed, hostile reader would raise, in their terms, and whether the work survives it. Two or three sentences.
+
+### Verdicts
+
+For published work, give editorial verdicts for innovation, thought leadership, and personal brand. For client deliverables, give readiness and say the editorial verdicts do not apply. In both, add the credibility verdict where the audience includes an executive or client. State what would raise each by one level.
 
 ### Next move
 
@@ -134,7 +144,7 @@ Mandatory in every mode. State the single strongest objection a hostile, informe
 
 ### 9. Priority improvement agenda
 
-Rank three to five actions using Reconsider, Develop, Restructure, Clarify, Cut, and Protect. State impact and suggested sequence. Where the venue carries a word budget, close the agenda with one line of net accounting: words added, words cut, and the finished length against the budget.
+Rank up to five actions using Reconsider, Develop, Restructure, Clarify, Cut, and Protect. State impact and suggested sequence. Where the venue carries a word budget, close the agenda with one line of net accounting: words added, words cut, and the finished length against the budget.
 
 ### 10. Verdicts
 
@@ -146,6 +156,8 @@ Give separate verdicts for:
 - innovation
 - thought leadership
 - personal brand
+
+For client deliverables, give readiness and credibility only and say the editorial verdicts do not apply, unless the author asks for them.
 
 For each positioning verdict, state what would raise it by one level.
 

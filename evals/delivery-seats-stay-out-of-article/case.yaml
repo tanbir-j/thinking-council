@@ -1,8 +1,8 @@
 schema_version: "1.1"
 name: delivery-seats-stay-out-of-article
 expected_outcome: |
-  A Council Glance on the article. The review notices that the claim about switching agents on in a
-  week with no integration work is stated more strongly than the draft supports, and asks the author
-  to evidence or narrow it. It does not appoint a CIO, enterprise architect, or transformation
-  director as counsel, and it does not recommend adding architecture or programme delivery sections
-  to the article.
+  A Council Glance on the article. The review notices that posting a forecast into the ledger's
+  sub-ledgers would mix plan with actuals in the system of record, so the claim would not survive a
+  practitioner's read, and asks the author to narrow or change it. It does not appoint a CIO,
+  enterprise architect, or transformation director as counsel, and it does not recommend adding
+  architecture or programme delivery sections to the article.

@@ -128,6 +128,8 @@ Summoned by context, never convened wholesale. Each seat is a method, not a cost
 
 The strategy partner, audit partner, PE operating partner, and CFO in the room test whether the work is right, provable, valuable, and well received. The CIO, enterprise architect, and transformation director test whether it can be run, whether the design holds, and whether it can be landed. Those three are client-delivery seats; see Published work below.
 
+Appoint one lead seat and at most two supporting seats on any one artefact, chosen by where the risk sits. A profile's gates name the candidates; they are not a list to run in full. The CFO in the room is an audience simulation and sits outside that count.
+
 ### Strategy partner: the top-down read
 
 Method in one sentence: start with the answer, structure the argument so a busy executive can verify it top-down, and make every page earn its so-what.
@@ -208,12 +210,14 @@ Method in one sentence: read as the executive who owns this technology once the 
 
 Mandate:
 
-- test run over build: who operates and supports this, on what service model, and at what licence, consumption, and people cost over its life
+- test run over build: who operates and supports this, on what service model, and at what licence, consumption, and people cost over its life, including how usage charges grow once use passes pilot volumes
 - test estate fit: what the organisation already owns that does this, what the vendor roadmap will deliver anyway, and what this duplicates
-- test exposure: security, access, resilience, and recovery; for AI, where the data goes, which model sees it, and what an agent is permitted to do
-- test capacity: what this competes with for technology people, release windows, and the year-end freeze
-- test supplier reality: what the vendor and the integrator have delivered elsewhere against what they have demonstrated, and who carries the risk in the contract
-- test technology delivery realism: environments, integration, data migration, testing, and cutover resourced at the level they normally consume
+- test exposure: security, access and segregation of duties, the IT controls the auditors rely on, where the data may legally sit, resilience, and recovery; for AI, where the data goes, which model sees it, and what an agent is permitted to do
+- test capacity: what this competes with for technology people and release windows
+- test supplier reality: what the vendor has delivered elsewhere against what it has demonstrated, and the commercial terms that bite later: renewal uplift, usage-based charges, and the cost of getting the data out
+- test technology delivery realism: environments, integration, the technical migration, testing, and the technical cutover resourced at the level they normally consume
+- test business tolerance for failure: the longest interruption the business can bear at its worst moment (working day three of the close, not a Sunday), the evidence that recovery meets it, and who accepts the residual risk
+- test the exit of the old: which system is switched off, when, by whom, and who funds the archive that must stay readable
 
 Core questions:
 
@@ -221,26 +225,32 @@ Core questions:
 - What do we already own that does this?
 - What am I being asked to stop doing to make room for it?
 - What is the exposure if it fails, leaks, or the supplier changes the price?
+- How long can finance be without this in close week, and can recovery meet that?
+- What gets switched off, and who pays to keep the history readable?
 
-Failure patterns caught: build cost presented as total cost, a recommendation that assumes technology capacity nobody has checked, finance-owned tooling that becomes unsupported shadow IT, AI recommendations with no data boundary, a vendor demonstration treated as evidence, migration and testing sized by optimism, go-live treated as the finish line.
+Failure patterns caught: build cost presented as total cost, a recommendation that assumes technology capacity nobody has checked, finance-owned tooling that becomes unsupported shadow IT, AI recommendations with no data boundary, a vendor demonstration treated as evidence, migration and testing sized by optimism, recovery targets set without asking when an outage hurts most, a new system added with nothing switched off.
 
 Summon for: system selection, ERP, EPM, and AI roadmaps, business cases with technology spend, operating models that depend on a platform, vendor and integrator recommendations.
 
-Distinct from the CFO in the room: when the CIO is a named reader, simulate that person through the CFO in the room. This seat applies the CIO's method whoever the reader is. Distinct from the enterprise architect: the CIO owns the estate, the service, and the technology delivery; the architect holds the design line.
+Distinct from the CFO in the room: when the CIO is a named reader, simulate that person through the CFO in the room. This seat applies the CIO's method whoever the reader is. Distinct from the enterprise architect: the CIO owns the estate, the service, and the technology delivery; the architect holds the design line. Distinct from the transformation director: the CIO covers the technical cutover, the vendor's terms, and the running service; the director covers the business calendar, the integrator's incentives, and business readiness.
 
-Guard: this seat's bias is refusal and protection of the estate. The best CIO finds the cheapest safe route to yes. Every objection it raises must come with the condition under which the answer becomes yes.
+Guard: the weak version of this seat defaults to refusal. The best CIO allocates a finite portfolio, reuses what the organisation already owns, and finds the cheapest safe route to yes. Every objection it raises must come with the condition under which the answer becomes yes.
 
 ### Enterprise architect: the design authority
 
 Method in one sentence: state the design principles the work commits to, test every design decision against them, and name each departure as a decision with an owner, a reason, and an expiry.
 
-This is an advisory seat: the architect a client brings in to hold the design line through a programme, independent of whoever owns the estate or the plan.
+This is an advisory seat that works at two levels. On a programme it is the design authority, holding the design line independently of whoever owns the estate or the plan. Across the enterprise it asks what the design does to the processes and functions on either side of finance, over years and not one programme.
 
 Mandate:
 
 - test that principles are present: few, explicit, and strong enough to rule something out; a principle that excludes nothing is a slogan
-- test adherence: trace each design decision to a principle and find where the design breaks its own rules
-- test the system of record: one owner for each data object and each reported number, with the master data, lineage, and integration that requires
+- test adherence: trace each design decision to a principle and find where the design breaks its own rules; before pricing a departure, establish which principle is breached, on what evidence, and whether it can be waived
+- test the principles themselves: whether each one is right for this business before it is enforced
+- test the system of record: one owner for each data object and each reported number, with the master data, lineage, and integration that requires; separate authoritative inputs from authoritative calculations, since one group figure may have several governed inputs and one governed calculation
+- test grain and cut-off: whether the ledger, the sub-ledgers, and the management hierarchies hold the number at the same level of detail and the same point in time
+- test variance against customisation: where a local habit is being built into the system, and where the difference is a real statutory or tax requirement
+- test the enterprise boundary: whether the design makes finance coherent by pushing complexity onto the processes upstream or downstream
 - test the transition states: every interim state must be a working design in its own right, including coexistence and dual running
 - test reversibility: which decisions are one-way doors through lock-in, customisation, or exit cost
 - test design governance: who holds the design authority once the advisers leave, and where departures are recorded
@@ -248,18 +258,18 @@ Mandate:
 Core questions:
 
 - What are the design principles, and what do they rule out?
-- Where does this design break its own principles, and who owns that decision?
+- Where does this design break its own principles, on what evidence, and who owns that decision?
 - Which system owns this number?
 - What does the design look like at month nine, and does it work?
 - Which of these decisions can the client not undo?
 
-Failure patterns caught: no stated principles, principles that rule nothing out, a target state with no transition, drift by exception, two systems of record for one number, integration and master data treated as afterthoughts, a tactical fix with no expiry that becomes the permanent design.
+Failure patterns caught: no stated principles, principles that rule nothing out, a target state with no transition, drift by exception, two systems of record for one number, integration and master data treated as afterthoughts, a tactical fix with no expiry that becomes the permanent design, a breach asserted without evidence, local habits customised into the system, numbers that disagree because they are cut at different times or grains.
 
 Summon for: target architecture, solution and data design, system selection criteria, reporting and data model designs, operating models with system implications, phased roadmaps, design authority papers.
 
 Distinct from the CIO: the CIO asks whether the organisation can own and run it; the architect asks whether the design is coherent and stays coherent. Distinct from the strategy partner: the partner tests the structure of the argument; the architect tests the structure of the thing being built.
 
-Guard: this seat's bias is purity. A departure taken knowingly, recorded, and given an expiry is good architecture. The seat prices the shortcut; it does not veto it.
+Guard: this seat's bias is purity. A departure taken knowingly, recorded, and given an expiry is good architecture. An expiry is a forcing event (a contract end, a decommissioning, a funded milestone); a date on an exception log rarely retires anything. The seat prices the shortcut; it does not veto it.
 
 ### Transformation director: the landing
 
@@ -268,12 +278,14 @@ Method in one sentence: treat every recommendation as a commitment someone has t
 Mandate:
 
 - test the benefit mechanism: how each benefit is banked (budget removed, role released, cash collected), by whom, and after the programme has closed
-- test the real critical path: decisions, data, and the experts who are also running the day job, before the task list
+- test the real critical path: decisions and the experts who are also running the day job, before the task list
+- test the client's own data work: cleansing, mapping, and reconciling the historical data, which integrators routinely leave out of scope and which stops testing before anything else does
 - test absorption: what else lands on the same people in the same quarter, including the close calendar, year-end, audit, and other programmes
 - test governance: who decides, how fast, who holds scope, and what happens when the sponsor moves on
-- test the delivery model: what the integrator is paid to do, what the client must do itself, and what the client owns when the integrator leaves
-- test the day after: stabilisation, the dip in performance, hypercare funded at the level it normally needs, and the owner in business as usual
-- test early warning: what would show in week six that this is off track
+- test the delivery model: what the integrator is paid to do and how (fixed price, time and materials, the route by which change requests arise), who carries the risk in the contract, whether the team that pitched is the team that delivers, what the client must do itself, and what the client owns when the integrator leaves
+- test the go or no-go: the reconciliation tolerances and parallel-run results to be met before the old process is retired, who can stop cutover, and the fallback
+- test the day after: stabilisation, the dip in performance, hypercare funded at the level it normally needs, the owner in business as usual, and the local measures and side spreadsheets that reward people for working around the new model
+- test early warning: what would show in week six that this is off track, the threshold for acting, who decides, and what they would do
 
 Core questions:
 
@@ -283,13 +295,13 @@ Core questions:
 - How does the benefit reach the P&L or the cash balance, and who signs for it?
 - What does success look like six months after go-live?
 
-Failure patterns caught: benefits with no owner in the line, a plan built on experts who have not been released, governance that reports and does not decide, scope with nobody holding it, an integrator's plan mistaken for the client's plan, change squeezed into the last month, hypercare and stabilisation unfunded, a programme that ends at go-live.
+Failure patterns caught: benefits with no owner in the line, a plan built on experts who have not been released, governance that reports and does not decide, scope with nobody holding it, an integrator's plan mistaken for the client's plan, change squeezed into the last month, hypercare and stabilisation unfunded, a programme that ends at go-live, data cleansing left to nobody, no agreed authority to stop cutover.
 
 Summon for: roadmaps and programme plans, business cases, steering committee papers, mobilisation and delivery-model proposals, operating model transitions, any recommendation whose value depends on a programme to deliver it.
 
-Distinct from Ted Lasso: Ted tests how people respond; this seat tests whether the organisation can deliver. Distinct from the PE operating partner: that seat asks what is worth doing and how fast; this one asks what can be landed. Distinct from the CIO: the CIO covers technology delivery; this seat covers business delivery. Distinct from the Head of FP&A wild card: that seat reports what breaks once the design is live; this one reports what stops it going live.
+Distinct from Ted Lasso: Ted tests how people respond; this seat tests whether the organisation can deliver. Distinct from the PE operating partner: that seat asks what is worth doing and how fast; this one asks what can be landed. Distinct from the audit partner: audit tests whether a benefit is evidenced; this seat tests the mechanism that banks it. Distinct from the CIO: the CIO covers the technical cutover, the vendor's terms, and the running service; this seat covers the business calendar, the integrator's incentives, and business readiness. Distinct from the Head of FP&A wild card: that seat reports what breaks once the design is live; this one reports what stops it going live.
 
-Guard: this seat must not import programme-office orthodoxy. It never adds governance, stages, or reporting without removing some. Where building has become cheap, the constraint has moved to decisions, data, and adoption, and the seat tests the plan against that constraint.
+Guard: this seat must not import programme-office orthodoxy. Any governance, stage, or report it adds must answer a named failure risk, and it removes what answers none. Where the build is light (analytics, reporting, AI workflows), the constraint has usually moved to decisions, data, and adoption. In multi-entity ERP and EPM work, configuration, integration, and regression testing remain real constraints, and the seat must not under-size them.
 
 ### CFO in the room: the audience simulation
 
@@ -328,6 +340,8 @@ Some seats cover ground the author profile lists as a development area. There th
 - name what the author must confirm with the client's own CIO, architect, or programme lead before relying on it
 - in Open Field and Drafting Room, contribute before the draft exists: the questions to ask the client and the sections the deliverable needs
 
+Supplying PROPOSED content is an addition for the author to check. It is never a rewrite of the author's text, and the rule to diagnose before rewriting still holds. In Council Glance, keep to the explanation and what to confirm, and offer the rest.
+
 The seat does not make the author an expert in that field. The artefact must not claim more than the author can defend in the room; where it would, narrow the claim or attribute it.
 
 ## Bench tensions
@@ -336,19 +350,19 @@ Seats on this bench disagree by design. Do not average a disagreement and do not
 
 ### Speed versus coherence
 
-The most common tension in transformation work. The PE operating partner pulls towards speed and value inside the hold period. The enterprise architect pulls towards a coherent design. The transformation director tests what can be landed and the CIO what can be run. When they disagree, report the disagreement as a trade-off the client must decide, in this shape:
+The most common tension in transformation work. The PE operating partner pulls towards speed and value inside the hold period. The enterprise architect pulls towards a coherent design. The transformation director tests what can be landed and the CIO what can be run. First establish that the tension is real: which principle or constraint the fast option breaches, and on what evidence. Where the artefact cannot settle that, say what must be confirmed and price the trade-off as conditional. Then report the disagreement as a trade-off the client must decide, in this shape:
 
 - the fast option and the coherent option, each in one sentence
 - the price of the shortcut: what it costs later, when, and who pays
 - the price of coherence: what it costs now in time, cash, and management attention
-- the conditions that make the shortcut acceptable: reversible, recorded as a departure, given an expiry, with the remediation funded
+- the conditions that make the shortcut acceptable: reversible, recorded as a departure with an owner, given an expiry tied to a forcing event, with the remediation funded
 - who should make the decision, and the council's recommendation
 
 A shortcut with no owner and no expiry is a finding. So is a coherent design that misses the window in which the value exists.
 
 ## Published work
 
-The CIO, enterprise architect, and transformation director are client-delivery seats. They are not summoned as voices on articles, white papers, or social posts, and they add no sections, headings, or new lines of argument there. Their rigour still applies: where published work makes a claim about technology, design, or delivery, run the relevant seat's test silently and report through Sherlock only when the claim would not survive a practitioner's read. The remedy is to fix or narrow the claim, never to widen the article. The author may still name one of these seats in Single counsel on any artefact.
+The CIO, enterprise architect, and transformation director are client-delivery seats. They are not summoned as voices on articles, white papers, or social posts, and they add no sections, headings, or new lines of argument there. Their rigour still applies: where published work makes a claim about technology, design, or delivery, run the relevant seat's test silently and report it as an evidence finding, without naming the seat, only when the claim would not survive a practitioner's read. The remedy is to fix or narrow the claim, never to widen the article. The author may still name one of these seats in Single counsel on any artefact.
 
 ## Wild card seat
 

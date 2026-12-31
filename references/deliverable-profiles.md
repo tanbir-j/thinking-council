@@ -4,6 +4,8 @@ Identify the deliverable before reviewing or drafting. If the user has not state
 
 Each profile gives the reader's behaviour, what good looks like, the gates that apply, the failure patterns, and the form the Drafting Room produces.
 
+Gates name the candidate seats. Appoint one lead and at most two supporting practitioner seats, chosen by where the risk in this artefact sits. The Harness Team and the CFO in the room sit outside that count. In Single counsel the named seat runs alone, whatever the profile lists.
+
 ## Proposal or statement of work
 
 - Reader: a buyer comparing the author against two or three alternatives, reading the summary and the commercials first, the approach second, the team last.
@@ -32,7 +34,7 @@ Each profile gives the reader's behaviour, what good looks like, the gates that 
 
 - Reader: the CFO, then finance, then the audit committee if the number is large.
 - Good: baseline stated and sourced; benefits with owners, dates, and the mechanism that produces them; costs including internal time; the sensitivity that would kill the case; the option value of waiting; the case for doing nothing costed honestly.
-- Gates: Audit partner leads; PE operating partner where the owner is PE; Strategy partner on the top-down read; CIO where technology spend appears, on run cost and estate fit; Transformation director on the benefit mechanism and its owners.
+- Gates: Audit partner leads. Supporting, by risk: PE operating partner where the owner is PE; Strategy partner on the top-down read; CIO where technology spend appears, on run cost and estate fit; Transformation director on the benefit mechanism and its owners.
 - Failure patterns: benefits without baseline, savings that are cost avoidance in disguise, benefits realised in year one of a three-year programme, no downside case, internal cost ignored, technology cost without change cost.
 - Form: full draft permitted with every number flagged by provenance. Never invent a number; mark the slot.
 
@@ -56,7 +58,7 @@ Each profile gives the reader's behaviour, what good looks like, the gates that 
 
 - Reader: the sponsor for what they can report, the programme team for sequence, the owner for dates and value.
 - Good: sequenced by dependency and value, not by workstream; early visible wins before structural work; decision points named; what is deliberately deferred and why; resourcing honest about management bandwidth.
-- Gates: Transformation director on whether it lands; PE operating partner on value and speed; Sun Tzu on sequence; Ted Lasso on capacity; CIO on technology capacity and the change calendar; Enterprise architect on the interim states; Audit partner where benefits appear. Where speed and coherence pull apart, report the trade-off as a decision (see Bench tensions in [council-roster.md](council-roster.md)).
+- Gates: Transformation director leads on whether it lands. Supporting, by risk: PE operating partner on value and speed; CIO on technology capacity and release windows; Enterprise architect on the interim states; Audit partner where benefits appear. Sun Tzu on sequence; Ted Lasso on capacity. Where speed and coherence pull apart, report the trade-off as a decision (see Bench tensions in [council-roster.md](council-roster.md)).
 - Failure patterns: Gantt as argument, everything starting in month one, no decision points, benefits at the end, roadmaps that ignore the close calendar and year-end.
 - Form: full draft permitted.
 

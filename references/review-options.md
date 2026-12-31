@@ -25,7 +25,7 @@ Six optional extras that make a review more independent, closer to how the reade
 ## 1. Choosing options
 
 - **Named by the author.** "Full Council, blind and skim" turns on those two. "Standard" or "no options" turns on none. "All options" turns on every option that applies to the mode.
-- **Set in the author profile.** The profile may list default options and say whether to ask each time.
+- **Set in the author profile.** The profile may list default options and say whether to ask each time. Read that one line before starting, and nothing else in the profile while `blind` may be on.
 - **Offered once.** In Full Council, Final Gate, and Boardroom Rehearsal, when the author has named no options and the profile sets no default, ask one short question before starting. List the options that apply, with "standard review, no options" first. Use a multiple-choice question tool where the environment has one. Never ask twice in a session; reuse the answer for later rounds unless the author changes it.
 - **Not offered** in Council Glance, Close Read, Single counsel, Open Field, or Drafting Room. The author may still ask for an option by name in any mode.
 - **Unattended.** If nobody is there to answer, use the profile default, or the standard review if there is none, and say which was used.
